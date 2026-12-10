@@ -8,26 +8,30 @@
   <meta name="robots" content="noindex, nofollow">
   <title>Privacy & cookies · Sonic Tonic Collective</title>
   <link rel="icon" href="/favicon.svg?v=3" type="image/svg+xml" sizes="any">
-  <link rel="stylesheet" href="/assets/site-v2.css">
-  <style>.legal{max-width:52rem}.legal h1{font-size:clamp(3.7rem,9vw,8rem)}.legal h2{margin:3rem 0 .7rem;font-size:1.55rem;text-transform:uppercase}.legal p,.legal li{font-family:system-ui,sans-serif;line-height:1.7}.legal a{text-underline-offset:.2rem}</style>
-  <script src="/assets/site-v2.js" defer></script>
+  <link rel="stylesheet" href="/assets/site-v2.css?v=signal-4">
+  
+  <script src="/assets/site-v2.js?v=signal-4" defer></script>
   <script src="/assets/consent.js" defer></script>
 </head>
-<body>
+<body class="privacy-page">
   <div class="page-field" aria-hidden="true"></div>
-  <header class="site-header"><a href="/" aria-label="Sonic Tonic Collective home"><img class="brand" src="/brand/stc-logo.svg" alt="Sonic Tonic Collective"></a><nav class="site-nav" aria-label="Main navigation"><a href="/">Home</a><a href="/community">Community</a><a href="/donate">Donate</a></nav></header>
-  <main class="shell"><article class="section legal"><p class="section-kicker">Last updated · 9 November 2026</p><h1 class="display">Privacy &amp; cookies.</h1>
-    <h2>Website visits</h2><p>You can visit the public website without creating an account. Our hosting provider necessarily processes technical request data such as IP address, browser information and timestamps to deliver and protect the site.</p>
-    <h2>Necessary storage</h2><p><strong>stc_privacy_preferences</strong> is a first-party cookie that remembers your privacy choices for six months. It does not track you across websites.</p>
-    <h2>Community registration</h2><p>When you apply to join the STC community, we process the details you enter in the form to review your registration, maintain our member administration and send the WhatsApp community invitation. The form clearly marks required and optional fields.</p><p>Registration data is stored in a restricted Google Sheet. The invite email is sent through Zoho CPaaS. We record when you registered, which consent text was shown and whether the invitation was sent.</p>
-    <h2>Email updates</h2><p>Email updates about STC events, Open Decks and opportunities are optional. We only send them when you actively select the separate email consent option. You can withdraw that consent at any time.</p>
-    <h2>WhatsApp community</h2><p>The WhatsApp invitation is sent to the email address you provide. After joining, WhatsApp processes your account and community activity under its own terms and privacy information. Do not share the invitation link publicly.</p>
-    <h2>Payments &amp; fraud prevention</h2><p>Stripe only loads on the donation page after you allow this optional category. Stripe may process payment details, device information and activity data to provide the payment service and help detect fraud. STC does not receive your full card details.</p>
-    <h2>Donation records</h2><p>When a donation succeeds, Stripe sends STC a secure server-to-server notification. STC stores a minimal record containing amount, currency, payment status, Stripe identifiers and timestamps for statistics and duplicate protection. This webhook does not store the donor's name, email address, IP address or card details.</p>
-    <h2>Your choices and rights</h2><p>You can change your website privacy settings using the button below. You can also ask STC to access, correct or remove your community registration data, or withdraw your email consent.</p><p><button class="secondary" type="button" data-consent-manage>Change privacy settings</button></p>
-    <h2>Contact</h2><p>Questions about privacy or your registration can be sent through our <a href="/instagram" target="_blank" rel="noopener noreferrer">Instagram account</a> until a dedicated privacy email address is published.</p>
-  </article></main>
-  <footer class="site-footer shell"><span>© <span data-current-year></span> Sonic Tonic Collective · Amsterdam</span><nav class="footer-links"><a href="/">Home</a><a href="/community">Community</a></nav></footer>
+  <header class="site-header">
+    <a href="/" aria-label="Sonic Tonic Collective home"><img class="brand" src="/brand/stc-logo.svg" alt="Sonic Tonic Collective"></a>
+    <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-navigation">Menu</button>
+    <nav class="site-nav" id="site-navigation" data-site-nav aria-label="Main navigation">
+      <a href="/index-v2.html#collective">Collective</a>
+      <a href="/index-v2.html#community">Community</a>
+      <a href="/index-v2.html#open-decks">Open Decks</a>
+      <a href="/index-v2.html#events">Events</a>
+      <a href="/index-v2.html#sounds">Sounds</a>
+      <a href="/donate">Donate</a>
+    </nav>
+  </header>
+  <main class="shell"><article class="section legal"><h1 class="display">Privacy &amp; cookies</h1><p>Last updated: 21 October 2026.</p><h2>What this site processes</h2><p>The public website can be visited without creating an account. Our hosting provider necessarily processes technical request data, such as IP address, browser information and timestamps, to deliver and protect the site.</p><h2>Community registration</h2><p>The current registration link opens our Google Forms signup form. Consult the information and consent choices provided in that form before submitting.</p><h2>Necessary storage</h2><p><strong>stc_privacy_preferences</strong> is a first-party cookie that remembers your privacy choices for six months. It is necessary to avoid asking you on every visit and does not track you across websites.</p><h2>Payments &amp; fraud prevention</h2><p>Stripe is our payment provider. Stripe only loads on the donation page after you allow this optional category. Stripe may then process payment details, device information and activity data and use cookies or similar technologies to provide the embedded payment card and help detect fraud. STC does not receive your full card details.</p><h2>Donation records and statistics</h2><p>When a donation succeeds, Stripe sends STC a secure server-to-server notification. STC stores a minimal donation record containing the amount, currency, payment status, Stripe event and Checkout Session identifiers, Payment Link identifier and timestamps. This record is used for donation statistics and duplicate protection. The webhook does not store the donor's name, email address, IP address or card details.</p><h2>Change your choice</h2><p>You can change or withdraw your payment consent at any time. If you withdraw consent while Stripe is active, the page reloads so the Stripe component is removed.</p><p><button class="secondary" type="button" data-consent-manage>Change privacy settings</button></p><h2>More information</h2><p>Questions can be sent to STC through our <a href="/instagram" target="_blank" rel="noopener noreferrer">Instagram account<span class="sr-only"> (opens in a new tab)</span></a>.</p></article></main>
+  <footer class="site-footer shell">
+    <span>© <span data-current-year></span> Sonic Tonic Collective · Amsterdam</span>
+    <nav class="footer-links" aria-label="Footer navigation"><a href="/donate">Donate</a><a href="/privacy">Privacy &amp; cookies</a><button type="button" data-consent-manage>Cookie preferences</button></nav>
+  </footer>
   <span class="staging-badge">Staging preview</span>
   <section class="consent-banner" data-consent-banner hidden role="dialog" aria-modal="true" aria-labelledby="consent-title" aria-describedby="consent-description"><div class="consent-card"><div><h2 id="consent-title">Your privacy choices</h2><p id="consent-description">We use a necessary cookie to remember your choice. Stripe only loads when you allow payments and fraud prevention.</p></div><div class="consent-actions"><button class="primary" type="button" data-consent-accept>Accept all</button><button class="secondary" type="button" data-consent-reject>Reject optional</button><button class="secondary" type="button" data-consent-manage>Manage preferences</button></div></div></section>
   <dialog class="consent-dialog" data-consent-dialog aria-labelledby="preferences-title"><form method="dialog"><h2 id="preferences-title">Privacy preferences</h2><p>Choose which optional service may run on this site.</p><div class="consent-option"><strong>Necessary</strong><input type="checkbox" checked disabled><small>Stores your privacy choice for six months and supports core site security.</small></div><div class="consent-option"><strong>Payments &amp; fraud prevention</strong><input type="checkbox" data-payment-choice><small>Loads Stripe on the donation page. Stripe may process device and activity data and may set its own cookies.</small></div><div class="consent-actions"><button class="primary" type="button" data-consent-dialog-accept>Accept all</button><button class="secondary" value="save" data-consent-save>Save choices</button><button class="secondary" value="cancel">Cancel</button></div></form></dialog>

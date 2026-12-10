@@ -91,7 +91,7 @@
       const tickets = document.createElement("a");
       tickets.className = "button";
       tickets.href = upcoming.ticketUrl;
-      tickets.textContent = "Tickets ↗";
+      tickets.textContent = "Tickets";
       details.append(eyebrow, title, meta, lineup, tickets);
       article.append(imageWrap, details);
       stage.replaceChildren(article);

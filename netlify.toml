@@ -7,23 +7,18 @@
   status = 302
 
 [[redirects]]
-  from = "/events"
-  to = "https://shop.weeztix.com/8f00acf9-cd91-452a-ae22-7fa14a0a77bc"
-  status = 302
-
-[[redirects]]
   from = "/signup"
-  to = "/community"
+  to = "https://docs.google.com/forms/d/e/1FAIpQLSfkCK7nf1Eng3eyBghQrY6sk-PkRzoguNkHh3pbwtckFfwOeA/viewform"
   status = 302
 
 [[redirects]]
   from = "/join"
-  to = "/community"
+  to = "https://docs.google.com/forms/d/e/1FAIpQLSfkCK7nf1Eng3eyBghQrY6sk-PkRzoguNkHh3pbwtckFfwOeA/viewform"
   status = 302
 
 [[redirects]]
   from = "/opendecks"
-  to = "/community#join"
+  to = "https://docs.google.com/forms/d/e/1FAIpQLSfkCK7nf1Eng3eyBghQrY6sk-PkRzoguNkHh3pbwtckFfwOeA/viewform"
   status = 302
 
 [[redirects]]
