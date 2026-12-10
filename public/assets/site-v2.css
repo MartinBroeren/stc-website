@@ -625,3 +625,34 @@ img { display: block; max-width: 100%; }
 
 /* Keep linked sections visible beneath the sticky navigation. */
 .home-canvas [id] { scroll-margin-top: 5rem; }
+
+/* Signal Canvas: editorial headline hierarchy, shared donation pages. */
+.home-canvas .signal-chapter .display { font-size: clamp(2.9rem, 5.9vw, 6.3rem); line-height: .68; }
+.home-canvas .signal-community .display { font-size: clamp(3.1rem, 6.5vw, 6.9rem); }
+.home-canvas .signal-open .display { font-size: clamp(3.7rem, 7.7vw, 8.4rem); }
+.home-canvas .event-heading .display { font-size: clamp(2.8rem, 4.9vw, 5.25rem); line-height: .68; }
+.home-canvas .sounds-heading .display { font-size: clamp(2.8rem, 5.46vw, 5.95rem); line-height: .68; }
+body.donate-page, body.thank-you-page { min-height: 100svh; display: flex; flex-direction: column; }
+.support-shell { flex: 1; display: flex; flex-direction: column; }
+.support-layout { position: relative; isolation: isolate; flex: 1; display: grid; align-content: center; justify-items: start; padding: clamp(3rem, 6vw, 6rem) var(--pad); overflow: clip; }
+.support-layout::before { position: absolute; z-index: -2; inset: 0; content: ""; background: radial-gradient(ellipse at 12% 72%, rgba(214,96,22,.16), transparent 55%), radial-gradient(ellipse at 84% 30%, rgba(105,49,168,.23), transparent 60%), radial-gradient(ellipse at 75% 85%, rgba(24,79,158,.12), transparent 50%); pointer-events: none; }
+.support-layout .orbit { z-index: -1; right: 4%; width: min(36vw, 33rem); opacity: .55; }
+.support-content { max-width: min(100%, 52rem); }
+.support-content .display { font-size: clamp(3rem, 6.2vw, 7rem); line-height: .75; }
+.support-content .display strong { font-weight: 850; }
+.support-content .body-copy { max-width: 39rem; }
+.support-content .body-copy + .body-copy { margin-top: 1rem; }
+.support-action { width: min(100%, 36rem); margin-top: 2rem; }
+.support-action p { margin: 0 0 1rem; font: 1rem/1.55 system-ui,sans-serif; color: var(--muted); }
+.support-action .button { min-width: min(100%, 15rem); justify-content: space-between; }
+.support-content .redirect-note { color: var(--muted); }
+.support-content .button { margin-top: 1.5rem; }
+@media (max-width: 720px) {
+  .home-canvas .signal-chapter .display { font-size: clamp(2.65rem, 10.5vw, 4.35rem); }
+  .home-canvas .signal-community .display { font-size: clamp(2.8rem, 11vw, 4.6rem); }
+  .home-canvas .signal-open .display { font-size: clamp(3rem, 12vw, 5rem); }
+  .home-canvas .event-heading .display, .home-canvas .sounds-heading .display { font-size: clamp(2.6rem, 10.5vw, 4.4rem); }
+  .support-layout { padding-block: 3rem; }
+  .support-layout .orbit { right: -10rem; width: 24rem; opacity: .32; }
+  .support-content .display { font-size: clamp(2.8rem, 11vw, 4.5rem); }
+}
