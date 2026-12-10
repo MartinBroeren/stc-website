@@ -72,3 +72,15 @@
  .canvas-release .path-actions { width:100%; }
 }
 @media(prefers-reduced-motion:reduce) { .canvas-release .event-wave i,.canvas-release .orbit { animation:none !important; } }
+
+/* Explicit placement prevents legacy grid rules creating implicit columns. */
+.home-canvas.canvas-release .signal-open > .section-kicker { grid-column:1; grid-row:1; }
+.home-canvas.canvas-release .signal-open > :is(.display,.body-copy,.deck-path,.path-actions) { grid-column:1; grid-row:auto; min-width:0; }
+.home-canvas.canvas-release .signal-donate > :is(.section-kicker,.display,.body-copy,.button) { grid-column:1; grid-row:auto; }
+.home-canvas.canvas-release .signal-events.no-upcoming .event-stage { display:none; }
+.home-canvas.canvas-release .signal-sounds .sound-links { margin-top:0; }
+@media(max-width:720px) {
+ .home-canvas.canvas-release .signal-events .event-introduction { grid-column:1; grid-row:2; }
+ .home-canvas.canvas-release .signal-events .event-wave { grid-column:1; grid-row:3; }
+ .home-canvas.canvas-release .signal-sounds .sound-links { grid-column:1; grid-row:4; }
+}
