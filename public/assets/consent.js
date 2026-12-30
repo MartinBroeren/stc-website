@@ -99,6 +99,7 @@
     const choice = writeChoice(payments);
     if (dialog && dialog.open) dialog.close();
     applyChoice(choice, previousChoice);
+    document.dispatchEvent(new Event("stc:privacy-choice"));
   }
 
   function openPreferences() {
