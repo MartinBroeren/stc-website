@@ -12,6 +12,21 @@
   status = 302
 
 [[redirects]]
+  from = "/index-v2.html"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/index-v2"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/community"
+  to = "/signup"
+  status = 302
+
+[[redirects]]
   from = "/join"
   to = "https://docs.google.com/forms/d/e/1FAIpQLSfkCK7nf1Eng3eyBghQrY6sk-PkRzoguNkHh3pbwtckFfwOeA/viewform"
   status = 302
@@ -52,7 +67,7 @@
     Strict-Transport-Security = "max-age=31536000; includeSubDomains"
     X-Content-Type-Options = "nosniff"
     X-Frame-Options = "DENY"
-    X-Robots-Tag = "noindex, nofollow"
+
 
 [[headers]]
   for = "/brand/*"
