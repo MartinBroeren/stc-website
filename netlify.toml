@@ -7,18 +7,23 @@
   status = 302
 
 [[redirects]]
-  from = "/events"
-  to = "https://shop.weeztix.com/8f00acf9-cd91-452a-ae22-7fa14a0a77bc"
-  status = 302
-
-[[redirects]]
   from = "/signup"
   to = "https://docs.google.com/forms/d/e/1FAIpQLSfkCK7nf1Eng3eyBghQrY6sk-PkRzoguNkHh3pbwtckFfwOeA/viewform"
   status = 302
 
 [[redirects]]
+  from = "/index-v2.html"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/index-v2"
+  to = "/"
+  status = 301
+
+[[redirects]]
   from = "/community"
-  to = "https://docs.google.com/forms/d/e/1FAIpQLSfkCK7nf1Eng3eyBghQrY6sk-PkRzoguNkHh3pbwtckFfwOeA/viewform"
+  to = "/signup"
   status = 302
 
 [[redirects]]
@@ -54,7 +59,7 @@
 [[headers]]
   for = "/*"
   [headers.values]
-    Content-Security-Policy = "default-src 'none'; script-src 'self' https://js.stripe.com; style-src 'unsafe-inline'; img-src 'self' data: https://*.stripe.com; font-src 'self'; connect-src 'self' https://api.stripe.com https://r.stripe.com https://m.stripe.com; frame-src https://js.stripe.com https://hooks.stripe.com https://checkout.stripe.com https://buy.stripe.com; base-uri 'none'; form-action 'self' https://checkout.stripe.com https://buy.stripe.com; frame-ancestors 'none'; object-src 'none'; upgrade-insecure-requests"
+    Content-Security-Policy = "default-src 'none'; script-src 'self' https://js.stripe.com; style-src 'unsafe-inline' 'self'; img-src 'self' data: https://*.stripe.com; font-src 'self'; connect-src 'self' https://api.stripe.com https://r.stripe.com https://m.stripe.com; frame-src https://js.stripe.com https://hooks.stripe.com https://checkout.stripe.com https://buy.stripe.com; base-uri 'none'; form-action 'self' https://checkout.stripe.com https://buy.stripe.com; frame-ancestors 'none'; object-src 'none'; upgrade-insecure-requests"
     Cross-Origin-Opener-Policy = "same-origin"
     Cross-Origin-Resource-Policy = "same-origin"
     Permissions-Policy = "accelerometer=(), autoplay=(), camera=(), geolocation=(), gyroscope=(), microphone=(), usb=()"
@@ -62,6 +67,7 @@
     Strict-Transport-Security = "max-age=31536000; includeSubDomains"
     X-Content-Type-Options = "nosniff"
     X-Frame-Options = "DENY"
+
 
 [[headers]]
   for = "/brand/*"
