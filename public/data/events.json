@@ -9,11 +9,16 @@
       "timeLabel": "21:00–04:00",
       "venue": "Club UP",
       "city": "Amsterdam",
-      "lineup": ["USIA", "B LUCID B2B JUDOC", "DARK CIRCLES", "MOMENTIX"],
+      "lineup": [
+        "USIA",
+        "B LUCID B2B JUDOC",
+        "DARK CIRCLES",
+        "MOMENTIX"
+      ],
       "image": "/assets/email/stc-purple-link-lineup-2026.jpg",
       "imageAlt": "Sonic Tonic Collective and Purple Link Foundation event line-up",
       "ticketUrl": "/tickets",
-      "status": "published"
+      "status": "postponed"
     }
   ]
 }
